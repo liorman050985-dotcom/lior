@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>אקולוקו - Ekoloko | עולם וירטואלי</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>🌿 אקולוקו</h1>
+                    <p class="tagline">עולם וירטואלי חי</p>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">בית</a></li>
+                    <li><a href="#about">אודות</a></li>
+                    <li><a href="#games">משחקים</a></li>
+                    <li><a href="#features">תכונות</a></li>
+                    <li><a href="#contact">צור קשר</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>ברוכים הבאים לאקולוקו</h2>
+                <p>עולם וירטואלי מלא הרפתקאות, משחקים ודברים שווים לגילך!</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('login')">התחברות</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('about')">עוד מידע</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="character">👤</div>
+                <div class="floating-elements">
+                    <div class="element element1">🎮</div>
+                    <div class="element element2">💰</div>
+                    <div class="element element3">⭐</div>
+                    <div class="element element4">🏆</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2>מה זה אקולוקו?</h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="icon">🌍</div>
+                    <h3>עולם וירטואלי</h3>
+                    <p>חוו עולם דיגיטלי מרתק עם תווים ייחודיים ומטבע משלך</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon">🎮</div>
+                    <h3>משחקים מרוב</h3>
+                    <p>שחקו עשרות משחקים שונים, כל אחד עם אתגרים ייחודיים</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon">👥</div>
+                    <h3>חברים ודרכים</h3>
+                    <p>גדלו עם חברים, ערכו מסיבות וחוויות משותפות</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon">💎</div>
+                    <h3>איסוף פריטים</h3>
+                    <p>אספו פריטים נדירים, בגדים וקישוטים למתחם שלכם</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Games Section -->
+        <section id="games" class="games">
+            <h2>משחקים פופולריים</h2>
+            <div class="games-grid">
+                <div class="game-card">
+                    <div class="game-icon">🎯</div>
+                    <h3>ציד האוצר</h3>
+                    <p>חפשו אוצרות מוסתרים בכל פינת העולם</p>
+                    <button class="btn btn-small">שחקו עכשיו</button>
+                </div>
+                <div class="game-card">
+                    <div class="game-icon">🏃</div>
+                    <h3>מרוץ בר־בריאות</h3>
+                    <p>התחרו בחברים בתחרויות מהירות ותופסות</p>
+                    <button class="btn btn-small">שחקו עכשיו</button>
+                </div>
+                <div class="game-card">
+                    <div class="game-icon">🧩</div>
+                    <h3>פאזל דיגיטלי</h3>
+                    <p>פתרו פאזלים חכמים וספגו בונוסים דעת</p>
+                    <button class="btn btn-small">שחקו עכשיו</button>
+                </div>
+                <div class="game-card">
+                    <div class="game-icon">🎨</div>
+                    <h3>בניית בית</h3>
+                    <p>עיצבו את הבית החלומות שלכם באקולוקו</p>
+                    <button class="btn btn-small">שחקו עכשיו</button>
+                </div>
+                <div class="game-card">
+                    <div class="game-icon">🌟</div>
+                    <h3>כוכב השבוע</h3>
+                    <p>הפכו לכוכב העולם וזכו בתרומות</p>
+                    <button class="btn btn-small">שחקו עכשיו</button>
+                </div>
+                <div class="game-card">
+                    <div class="game-icon">🎭</div>
+                    <h3>משחק תפקידים</h3>
+                    <p>כניסו לתפקידים שונים והיו מי שאתם רוצים</p>
+                    <button class="btn btn-small">שחקו עכשיו</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <h2>תכונות ייחודיות</h2>
+            <div class="features-list">
+                <div class="feature-item">
+                    <div class="feature-number">✓</div>
+                    <h3>מטבע וירטואלי</h3>
+                    <p>הרויחו "אקוקש" על ידי משחק וישתמשו בו לקנייה</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">✓</div>
+                    <h3>תווים אישיים</h3>
+                    <p>צרו דמות אישית בעיצוב משלכם ופסיכולוגיה</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">✓</div>
+                    <h3>בתים וחדרים</h3>
+                    <p>בנו והעיצבו את שלכם הביתה הדיגיטלי</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">✓</div>
+                    <h3>מערכת בן־לוויה</h3>
+                    <p>אחזו בחיות מחמד וירטואליות כדי להטפל בהן</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">✓</div>
+                    <h3>קהילה בטוחה</h3>
+                    <p>סביבה מדוקדקת ובטוחה לילדים</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">✓</div>
+                    <h3>ננדות חברתיות</h3>
+                    <p>שתתפו בהאירועים, המסיבות והחוויות משותפות</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Login Section -->
+        <section id="login" class="login-section">
+            <h2>התחברות לאקולוקו</h2>
+            <div class="login-container">
+                <form class="login-form">
+                    <div class="form-group">
+                        <label for="username">שם משתמש:</label>
+                        <input type="text" id="username" name="username" placeholder="הכנס שם משתמש" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">סיסמה:</label>
+                        <input type="password" id="password" name="password" placeholder="הכנס סיסמה" required>
+                    </div>
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="remember" name="remember">
+                        <label for="remember">זכור אותי</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">כניסה לעולם</button>
+                    <p class="login-footer">אין לך חשבון? <a href="#signup">צור חשבון חדש</a></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Signup Section -->
+        <section id="signup" class="signup-section">
+            <h2>יצירת חשבון חדש</h2>
+            <div class="signup-container">
+                <form class="signup-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">שם פרטי:</label>
+                            <input type="text" id="first-name" name="first-name" placeholder="שמך" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">שם משפחה:</label>
+                            <input type="text" id="last-name" name="last-name" placeholder="שם משפחתך" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="new-username">שם משתמש:</label>
+                        <input type="text" id="new-username" name="new-username" placeholder="בחר שם משתמש ייחודי" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">דוא״ל:</label>
+                        <input type="email" id="email" name="email" placeholder="דוא״ל שלך" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="new-password">סיסמה:</label>
+                        <input type="password" id="new-password" name="new-password" placeholder="בחר סיסמה חזקה" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="birthdate">תאריך לידה:</label>
+                        <input type="date" id="birthdate" name="birthdate" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">צור חשבון</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2>צור קשר</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>איתנו</h3>
+                    <p><strong>דוא״ל:</strong> support@ekoloko.net</p>
+                    <p><strong>טלפון:</strong> 1-800-EKOLOKO</p>
+                    <p><strong>כתובת:</strong> עולם וירטואלי, אקולוקו</p>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="שמך" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="דוא״ל שלך" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="הודעתך..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">שלח הודעה</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>אקולוקו</h4>
+                    <ul>
+                        <li><a href="#home">בית</a></li>
+                        <li><a href="#about">אודות</a></li>
+                        <li><a href="#games">משחקים</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>משפחה</h4>
+                    <ul>
+                        <li><a href="#">למידע ההורים</a></li>
+                        <li><a href="#">בטיחות</a></li>
+                        <li><a href="#">פרטיות</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>צור קשר</h4>
+                    <ul>
+                        <li><a href="#">תמיכה</a></li>
+                        <li><a href="#">בעיות</a></li>
+                        <li><a href="#">משוב</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>עקב אותנו</h4>
+                    <div class="social-links">
+                        <a href="#">📘 פייסבוק</a>
+                        <a href="#">🐦 טוויטר</a>
+                        <a href="#">📸 אינסטגרם</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 אקולוקו - כל הזכויות שמורות | <a href="#">תנאי שימוש</a> | <a href="#">מדיניות פרטיות</a></p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
